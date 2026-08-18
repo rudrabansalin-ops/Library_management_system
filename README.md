@@ -61,17 +61,8 @@ Follow the interactive menu to add books/members or issue/return books.
 - The code previously crashed when CSV headers contained trailing spaces or when rows had unquoted commas. A fix was added to [file_handler.py](C:/TYPE/projects/library_management_system/file_handler.py) to normalize headers/values and to fall back to a line-based parser for malformed rows.
 - If the fallback parser issues warnings about skipped lines, consider cleaning or re-exporting the CSV with proper quoting.
 
-## Contributing
 
-Contributions are welcome. Suggested improvements:
 
-- Replace CSV persistence with a small database (SQLite) for robustness.
-- Add proper unit tests and a CI workflow.
-- Improve CSV parsing heuristics or fix the source CSV files.
-
-## License
-
-This repository currently has no license file. Add a LICENSE if you want to set terms for reuse.
 
 ---
 
