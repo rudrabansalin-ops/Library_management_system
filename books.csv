@@ -1,0 +1,103 @@
+BookID,Title,Author,Genre,ISBN,TotalCopies,AvailableCopies
+BK1001,The Silent Patient,Alex Michaelides,Biography,978-2-504-95319-0,1,0
+BK1002,Atomic Habits,James Clear,Biography,978-9-159-76510-3,1,0
+BK1003,The Alchemist,Paulo Coelho,Self-Help,978-6-171-41544-1,5,3
+BK1004,1984,George Orwell,Fiction,978-9-226-39260-9,1,1
+BK1005,To Kill a Mockingbird,Harper Lee,Fiction,978-3-147-82963-2,3,3
+BK1006,The Great Gatsby,F. Scott Fitzgerald,Science Fiction,978-8-220-84830-4,5,5
+BK1007,Sapiens,Yuval Noah Harari,Science Fiction,978-1-695-84868-3,3,0
+BK1008,Educated,Tara Westover,History,978-1-677-17812-9,2,1
+BK1009,The Hobbit,J.R.R. Tolkien,Romance,978-8-537-51175-7,5,3
+BK1010,Harry Potter and the Sorcerer's Stone,J.K. Rowling,Biography,978-4-354-33562-3,1,1
+BK1011,The Da Vinci Code,Dan Brown,History,978-7-996-55020-7,3,0
+BK1012,Angels and Demons,Dan Brown,Non-Fiction,978-8-528-31621-5,2,1
+BK1013,The Catcher in the Rye,J.D. Salinger,Self-Help,978-0-784-20173-8,5,2
+BK1014,Pride and Prejudice,Jane Austen,Biography,978-5-708-75100-9,4,0
+BK1015,Moby Dick,Herman Melville,Science,978-1-376-72141-1,1,1
+BK1016,War and Peace,Leo Tolstoy,Romance,978-9-797-68411-4,6,3
+BK1017,Crime and Punishment,Fyodor Dostoevsky,Romance,978-5-123-70515-5,2,2
+BK1018,The Brothers Karamazov,Fyodor Dostoevsky,Non-Fiction,978-7-160-38600-4,2,2
+BK1019,Brave New World,Aldous Huxley,Fantasy,978-6-500-75078-1,2,1
+BK1020,Fahrenheit 451,Ray Bradbury,Self-Help,978-8-384-27947-6,5,2
+BK1021,The Lord of the Rings,J.R.R. Tolkien,Thriller,978-6-467-99485-6,2,0
+BK1022,A Game of Thrones,George R.R. Martin,Non-Fiction,978-2-254-40403-3,1,1
+BK1023,The Kite Runner,Khaled Hosseini,Science,978-9-286-44438-4,1,0
+BK1024,Life of Pi,Yann Martel,Self-Help,978-8-478-89929-9,3,1
+BK1025,The Book Thief,Markus Zusak,Thriller,978-8-732-95847-0,4,4
+BK1026,Gone Girl,Gillian Flynn,Self-Help,978-6-508-61658-1,4,3
+BK1027,The Girl with the Dragon Tattoo,Stieg Larsson,Fiction,978-3-168-37363-7,2,0
+BK1028,"Thinking, Fast and Slow",Daniel Kahneman,Biography,978-9-153-23419-0,5,1
+BK1029,Outliers,Malcolm Gladwell,History,978-1-472-90443-0,1,0
+BK1030,The Power of Habit,Charles Duhigg,Classic,978-6-252-93153-4,3,2
+BK1031,Rich Dad Poor Dad,Robert Kiyosaki,Technology,978-1-218-73972-7,4,3
+BK1032,The Lean Startup,Eric Ries,Mystery,978-1-247-23393-5,6,2
+BK1033,Zero to One,Peter Thiel,Technology,978-2-628-13027-3,5,2
+BK1034,Deep Work,Cal Newport,Science Fiction,978-8-127-79220-4,6,6
+BK1035,The Subtle Art of Not Giving a F*ck,Mark Manson,Non-Fiction,978-4-630-58064-2,3,1
+BK1036,Ikigai,Hector Garcia,History,978-8-897-75889-5,6,1
+BK1037,Clean Code,Robert C. Martin,Classic,978-3-925-41377-6,6,6
+BK1038,The Pragmatic Programmer,Andrew Hunt,Fantasy,978-3-630-74589-5,6,0
+BK1039,Introduction to Algorithms,Thomas H. Cormen,Fiction,978-4-583-43970-3,6,4
+BK1040,Artificial Intelligence: A Modern Approach,Stuart Russell,Biography,978-7-927-55812-5,1,0
+BK1041,Python Crash Course,Eric Matthes,Non-Fiction,978-3-581-35782-5,2,1
+BK1042,Fluent Python,Luciano Ramalho,Classic,978-9-960-10250-7,6,2
+BK1043,Automate the Boring Stuff with Python,Al Sweigart,Philosophy,978-1-954-96584-1,4,1
+BK1044,You Don't Know JS,Kyle Simpson,Technology,978-2-544-93341-5,1,1
+BK1045,Eloquent JavaScript,Marijn Haverbeke,Technology,978-6-861-21130-2,2,0
+BK1046,Design Patterns,Erich Gamma,Fiction,978-2-704-70994-2,5,4
+BK1047,The Mythical Man-Month,Frederick Brooks,Technology,978-5-259-81913-8,2,0
+BK1048,Structure and Interpretation of Computer Programs,Harold Abelson,Fiction,978-1-639-28251-6,2,0
+BK1049,Cracking the Coding Interview,Gayle Laakmann McDowell,Fiction,978-4-317-48399-8,2,2
+BK1050,Grokking Algorithms,Aditya Bhargava,Biography,978-4-657-64920-2,1,1
+BK1051,A Brief History of Time,Stephen Hawking,Technology,978-9-934-77732-6,5,1
+BK1052,Cosmos,Carl Sagan,History,978-2-636-76918-0,4,1
+BK1053,The Selfish Gene,Richard Dawkins,Classic,978-0-894-29634-2,2,1
+BK1054,"Guns, Germs, and Steel",Jared Diamond,Classic,978-1-669-18094-5,6,4
+BK1055,Freakonomics,Steven D. Levitt,History,978-8-594-23907-8,1,0
+BK1056,The Innovators,Walter Isaacson,Fantasy,978-4-143-22811-8,4,4
+BK1057,Steve Jobs,Walter Isaacson,Fiction,978-1-553-52678-9,5,4
+BK1058,Elon Musk,Walter Isaacson,History,978-3-809-46331-7,5,4
+BK1059,Long Walk to Freedom,Nelson Mandela,Philosophy,978-7-619-42460-8,3,1
+BK1060,The Diary of a Young Girl,Anne Frank,Science,978-7-240-64609-1,4,3
+BK1061,Wuthering Heights,Emily Bronte,Biography,978-1-787-41541-6,1,0
+BK1062,Jane Eyre,Charlotte Bronte,Romance,978-4-902-26036-2,6,5
+BK1063,Little Women,Louisa May Alcott,Romance,978-5-246-43175-2,4,1
+BK1064,Anna Karenina,Leo Tolstoy,Thriller,978-1-507-73866-2,6,6
+BK1065,The Odyssey,Homer,Fantasy,978-2-823-66560-8,4,2
+BK1066,The Iliad,Homer,Self-Help,978-3-465-51749-1,6,2
+BK1067,Hamlet,William Shakespeare,Fiction,978-5-667-70118-7,6,0
+BK1068,Macbeth,William Shakespeare,Self-Help,978-5-629-91779-4,5,0
+BK1069,Romeo and Juliet,William Shakespeare,Non-Fiction,978-3-997-23733-1,3,2
+BK1070,A Tale of Two Cities,Charles Dickens,Fiction,978-2-376-26981-6,6,6
+BK1071,Great Expectations,Charles Dickens,Mystery,978-6-252-80333-8,5,3
+BK1072,Oliver Twist,Charles Dickens,Thriller,978-5-191-46577-0,6,1
+BK1073,The Chronicles of Narnia,C.S. Lewis,Self-Help,978-1-375-12206-1,3,0
+BK1074,Animal Farm,George Orwell,Classic,978-3-168-44662-1,4,0
+BK1075,Slaughterhouse-Five,Kurt Vonnegut,Biography,978-8-527-45108-9,2,0
+BK1076,One Hundred Years of Solitude,Gabriel Garcia Marquez,History,978-3-212-31161-4,1,0
+BK1077,Love in the Time of Cholera,Gabriel Garcia Marquez,Fantasy,978-4-743-49977-8,2,1
+BK1078,The Stranger,Albert Camus,Technology,978-8-788-33317-4,3,0
+BK1079,Siddhartha,Hermann Hesse,Mystery,978-0-115-12416-8,5,1
+BK1080,Man's Search for Meaning,Viktor Frankl,History,978-7-351-68596-1,6,6
+BK1081,The Road,Cormac McCarthy,Romance,978-6-772-74880-8,4,4
+BK1082,No Country for Old Men,Cormac McCarthy,Mystery,978-3-335-54918-3,6,5
+BK1083,Dune,Frank Herbert,Romance,978-2-514-55554-0,2,0
+BK1084,Ender's Game,Orson Scott Card,Non-Fiction,978-4-541-31397-0,1,1
+BK1085,The Martian,Andy Weir,Science,978-8-786-46953-9,2,2
+BK1086,Ready Player One,Ernest Cline,Mystery,978-0-570-34294-2,3,3
+BK1087,Fahrenheit 451,Ray Bradbury,Fiction,978-4-472-53113-8,3,1
+BK1088,Neuromancer,William Gibson,Fiction,978-4-323-56738-2,1,1
+BK1089,Snow Crash,Neal Stephenson,Self-Help,978-1-586-46559-8,6,1
+BK1090,The Handmaid's Tale,Margaret Atwood,Fantasy,978-8-894-10648-1,3,0
+BK1091,Beloved,Toni Morrison,Science Fiction,978-6-700-15461-6,1,1
+BK1092,The Color Purple,Alice Walker,Mystery,978-3-186-86753-8,2,2
+BK1093,Invisible Man,Ralph Ellison,Thriller,978-9-498-52747-7,2,1
+BK1094,Things Fall Apart,Chinua Achebe,Thriller,978-9-758-28972-0,6,4
+BK1095,Midnight's Children,Salman Rushdie,Romance,978-6-851-76262-2,5,4
+BK1096,The God of Small Things,Arundhati Roy,Classic,978-0-946-99977-9,6,5
+BK1097,A Suitable Boy,Vikram Seth,Thriller,978-3-187-14084-0,2,2
+BK1098,Train to Pakistan,Khushwant Singh,Biography,978-1-485-69164-8,1,0
+BK1099,Wings of Fire,A.P.J. Abdul Kalam,Romance,978-8-797-42054-7,3,0
+BK1100,The White Tiger,Aravind Adiga,Technology,978-1-866-75925-8,1,0
+BK1101,Sacred Games,Vikram Chandra,Thriller,978-7-358-19758-4,2,2
+BK1102,The Immortals of Meluha,Amish Tripathi,Philosophy,978-3-336-95187-7,4,3
