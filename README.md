@@ -17,11 +17,11 @@ These features are exposed through the interactive menu in [main.py](C:/TYPE/pro
 ## Project Structure
 
 - [main.py](C:/TYPE/projects/library_management_system/main.py) — CLI entrypoint and menu loop
-- [book.py](C:/TYPE/projects/library_management_system/book.py) — Book model and (de)serialization helpers
-- [member.py](C:/TYPE/projects/library_management_system/member.py) — Member model and helpers
+- [book.py](C:/TYPE/projects/library_management_system/book.py) — Book model 
+- [member.py](C:/TYPE/projects/library_management_system/member.py) — Member model
 - [issue_record.py](C:/TYPE/projects/library_management_system/issue_record.py) — Issue record model
 - [library_manager.py](C:/TYPE/projects/library_management_system/library_manager.py) — Managers for books, members, and issues
-- [file_handler.py](C:/TYPE/projects/library_management_system/file_handler.py) — CSV load/save utilities (contains robust parsing/fallback)
+- [file_handler.py](C:/TYPE/projects/library_management_system/file_handler.py) — CSV load/save utilities 
 - [exceptions.py](C:/TYPE/projects/library_management_system/exceptions.py) — Custom exceptions used across the app
 - [books.csv](C:/TYPE/projects/library_management_system/books.csv) — Sample book data
 - [members.csv](C:/TYPE/projects/library_management_system/members.csv) — Sample member data
@@ -66,8 +66,4 @@ Follow the interactive menu to add books/members or issue/return books.
 
 ---
 
-If you want, I can also:
-- Open malformed CSV lines and show which ones were skipped
-- Add a quick start script or a requirements file
-- Create a GitHub release / PR template
 
